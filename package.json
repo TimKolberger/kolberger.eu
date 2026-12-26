@@ -15,8 +15,8 @@
     "typecheck": "react-router typegen && tsc"
   },
   "dependencies": {
-    "@fontsource/comfortaa": "5.3.1",
-    "@fontsource/open-sans": "5.3.1",
+    "@fontsource/comfortaa": "6.0.0",
+    "@fontsource/open-sans": "6.0.0",
     "@react-router/node": "8.5.5",
     "@react-router/serve": "8.5.5",
     "blueimp-md5": "2.19.0",
